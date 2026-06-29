@@ -1,0 +1,17 @@
+:root {
+  color: #1f2937;
+  background: #f6f8fb;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.recharts-wrapper text {
+  font-size: 12px;
+}
